@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "category": "Apprenticeship",
@@ -167,7 +167,7 @@
       "details_url": "https://edc.nyc/workforce",
       "type": "Maritime and offshore wind workforce training",
       "funding": "Publicly funded programs and training investments",
-      "status": "Checked today"
+      "status": "Checked today; review wording"
     },
     {
       "category": "Scholarship",
